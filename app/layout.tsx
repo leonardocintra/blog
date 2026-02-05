@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Blog Pessoal",
+  title: "Leonardo's Blog",
   description: "Tecnologia, humor, religião e cotidiano.",
 };
 
@@ -34,7 +34,7 @@ export default function RootLayout({
         </main>
         <footer className="border-t py-6 text-center text-sm text-muted-foreground bg-muted/30">
           <div className="container mx-auto">
-            © {new Date().getFullYear()} Blog Pessoal. Todos os direitos reservados.
+            © {new Date().getFullYear()} Leonardo's Blog. Todos os direitos reservados.
           </div>
         </footer>
       </body>

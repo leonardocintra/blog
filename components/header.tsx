@@ -6,7 +6,7 @@ export function Header() {
     <header className="border-b bg-background sticky top-0 z-10">
       <div className="container mx-auto px-4 py-4 flex justify-between items-center max-w-4xl">
         <Link href="/" className="text-2xl font-bold tracking-tight hover:text-primary transition-colors">
-          Meu Blog
+          Leonardo's Blog
         </Link>
         <nav className="flex gap-4 items-center">
           <Link href="/" className="text-sm font-medium hover:underline">
@@ -15,6 +15,10 @@ export function Header() {
           <Link href="#" className="text-sm font-medium hover:underline text-muted-foreground">
             Sobre
           </Link>
+          <Link href="/contato" className="text-sm font-medium hover:underline text-muted-foreground">
+            Contato
+          </Link>
+          
         </nav>
       </div>
     </header>

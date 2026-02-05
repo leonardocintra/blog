@@ -10,7 +10,7 @@ export default async function Home() {
     <div className="space-y-12">
       <section className="text-center space-y-4 py-8 md:py-12">
         <h1 className="text-4xl md:text-6xl font-extrabold tracking-tighter text-balance">
-          Bem-vindo ao Meu Blog
+          Bem-vindo ao Leonardo's Blog
         </h1>
         <p className="text-xl text-muted-foreground max-w-2xl mx-auto text-balance">
           Um espaço para compartilhar ideias sobre tecnologia, vida, humor e muito mais.
