@@ -34,7 +34,7 @@ export default function RootLayout({
         </main>
         <footer className="border-t py-6 text-center text-sm text-muted-foreground bg-muted/30">
           <div className="container mx-auto">
-            © {new Date().getFullYear()} Leonardo's Blog. Todos os direitos reservados.
+            © {new Date().getFullYear()} Leonardo&apos;s Blog. Todos os direitos reservados.
           </div>
         </footer>
       </body>
